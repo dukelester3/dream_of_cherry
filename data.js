@@ -1,5 +1,5 @@
 // ===== 夜桜の夢 — Site Content Database =====
-// Generated: 2026/12/22 下午8:02:42
+// Generated: 2026/12/22 下午9:11:10
 
 const siteData = {
   "about": {
@@ -358,6 +358,162 @@ const siteData = {
     955
   ],
   "diary": [
+    {
+      "id": 1162,
+      "titleJa": "番号3683",
+      "titleZh": "番號3683",
+      "titleEn": "No. 3683",
+      "excerpt": "🇯🇵| 店長おすすめ 長期割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Store Manager's Recommendation: Long-term discount available (transportation expenses not included)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "Please place your order with the store manager if you are interested in the girl\nGleezy：jp5560 | Telegram：tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 21:10:10",
+      "images": [
+        "https://i.ibb.co/tTWYDfDw/photo-2026-10-13-14-07-36.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/tTWYDfDw/photo-2026-10-13-14-07-36.jpg",
+      "stats": {
+        "height": 160,
+        "cup": "D",
+        "age": 22,
+        "weight": 45
+      },
+      "published": true
+    },
+    {
+      "id": 1161,
+      "titleJa": "番号3682",
+      "titleZh": "番號3682",
+      "titleEn": "No. 3682",
+      "excerpt": "🇯🇵| 店長おすすめ 長期割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Special Long-term Discount (Transportation fees not included)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "For any girl who is interested, please place your order with the store manager\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 21:09:33",
+      "images": [
+        "https://i.ibb.co/hFzs5TTf/photo-2026-10-13-14-04-45.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/hFzs5TTf/photo-2026-10-13-14-04-45.jpg",
+      "stats": {
+        "height": 155,
+        "cup": "F",
+        "age": 23,
+        "weight": 48
+      },
+      "published": true
+    },
+    {
+      "id": 1160,
+      "titleJa": "番号3681",
+      "titleZh": "番號3681",
+      "titleEn": "No. 3681",
+      "excerpt": "🇯🇵| 店長おすすめ 長期割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Special Long-term Discount (Transportation fees not included)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "For the girl you are interested in, please place your order with the store manager\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 21:07:41",
+      "images": [
+        "https://i.ibb.co/8n3hyMW6/photo-2026-10-13-14-02-18.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/8n3hyMW6/photo-2026-10-13-14-02-18.jpg",
+      "stats": {
+        "height": 167,
+        "cup": "E",
+        "age": 24,
+        "weight": 46
+      },
+      "published": true
+    },
+    {
+      "id": 1159,
+      "titleJa": "番号3680",
+      "titleZh": "番號3680",
+      "titleEn": "No. 3680",
+      "excerpt": "🇯🇵| 店長おすすめ 長時間でお得（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Special: Long-term discounts available (excluding transportation fees)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "If you are interested in the girl, please place an order with the store manager.\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 21:06:28",
+      "images": [
+        "https://i.ibb.co/dsWV6wtC/photo-2026-10-08-02-07-50.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/dsWV6wtC/photo-2026-10-08-02-07-50.jpg",
+      "stats": {
+        "height": 167,
+        "cup": "E",
+        "age": 24,
+        "weight": 46
+      },
+      "published": true
+    },
+    {
+      "id": 1158,
+      "titleJa": "番号3679",
+      "titleZh": "番號3679",
+      "titleEn": "ID No. 3679",
+      "excerpt": "🇯🇵| 店長おすすめ 長期割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Special Long-term Discount (Transportation fees not included)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "Please place your order with the store manager for the girl you are interested in.\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 21:05:17",
+      "images": [
+        "https://i.ibb.co/zh5DwNXj/photo-2026-10-08-02-06-07.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/zh5DwNXj/photo-2026-10-08-02-06-07.jpg",
+      "stats": {
+        "height": 162,
+        "cup": "F",
+        "age": 27,
+        "weight": 47
+      },
+      "published": true
+    },
+    {
+      "id": 1157,
+      "titleJa": "番号3678",
+      "titleZh": "番號3678",
+      "titleEn": "Number 3678",
+      "excerpt": "🇯🇵| 店長おすすめ 長時間割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Recommendation Long-term Discount (Transportation fees not included)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "For interested girls, please place your order with the store manager\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 20:43:42",
+      "images": [
+        "https://i.ibb.co/6cHnGZyK/photo-2026-10-08-02-04-18.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/6cHnGZyK/photo-2026-10-08-02-04-18.jpg",
+      "stats": {
+        "height": 157,
+        "cup": "D",
+        "age": 22,
+        "weight": 42
+      },
+      "published": true
+    },
     {
       "id": 1156,
       "titleJa": "番号3677",
