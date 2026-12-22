@@ -1,5 +1,5 @@
 // ===== 夜桜の夢 — Site Content Database =====
-// Generated: 2026/12/19 下午5:05:48
+// Generated: 2026/12/22 下午8:02:42
 
 const siteData = {
   "about": {
@@ -358,6 +358,84 @@ const siteData = {
     955
   ],
   "diary": [
+    {
+      "id": 1156,
+      "titleJa": "番号3677",
+      "titleZh": "番號3677",
+      "titleEn": "No. 3677",
+      "excerpt": "夜桜の夢 日本高級デリバリー 【国籍不問】",
+      "excerptZh": "夜桜の夢日本高級外送【不限國籍】",
+      "excerptEn": "Yozakura's Dream Japan High-End Delivery [All Nationalities Welcome]",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "Please place your order with the store manager if you are interested in the girl\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 17:13:36",
+      "images": [
+        "https://i.ibb.co/sJjf4Kmb/photo-2026-10-08-01-58-13.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/sJjf4Kmb/photo-2026-10-08-01-58-13.jpg",
+      "stats": {
+        "height": 160,
+        "cup": "G",
+        "age": 22,
+        "weight": 45
+      },
+      "published": true
+    },
+    {
+      "id": 1155,
+      "titleJa": "番号3676",
+      "titleZh": "番號3676",
+      "titleEn": "No. 3676",
+      "excerpt": "夜桜の夢 日本高級デリバリー【国籍不問】",
+      "excerptZh": "夜桜の夢日本高級外送【不限國籍】",
+      "excerptEn": "Yozakura's Dream Japan High-End Delivery [All Nationalities Welcome]",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "Please place your order with the store manager for the girl you are interested in.\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 17:12:15",
+      "images": [
+        "https://i.ibb.co/3mc7Z5zd/photo-2026-10-08-01-54-59.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/3mc7Z5zd/photo-2026-10-08-01-54-59.jpg",
+      "stats": {
+        "height": 162,
+        "cup": "C",
+        "age": 26,
+        "weight": 42
+      },
+      "published": true
+    },
+    {
+      "id": 1154,
+      "titleJa": "番号3675",
+      "titleZh": "番號3675",
+      "titleEn": "No. 3675",
+      "excerpt": "夜桜の夢日本高級デリバリー【国籍問わず】",
+      "excerptZh": "夜桜の夢日本高級外送【不限國籍】",
+      "excerptEn": "Night Cherry Blossom Dream Japan Premium Delivery [All Nationalities Welcome]",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "Please place your order with the store manager for the girl you are interested in.\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.22",
+      "createdAt": "2026.12.22 17:11:25",
+      "images": [
+        "https://i.ibb.co/zHXNDBZ7/photo-2026-10-08-01-52-26.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/zHXNDBZ7/photo-2026-10-08-01-52-26.jpg",
+      "stats": {
+        "height": 160,
+        "cup": "F",
+        "age": 23,
+        "weight": 48
+      },
+      "published": true
+    },
     {
       "id": 1153,
       "titleJa": "番号3674",
