@@ -1,5 +1,5 @@
 // ===== 夜桜の夢 — Site Content Database =====
-// Generated: 2026/12/26 下午4:53:53
+// Generated: 2026/12/26 下午4:54:44
 
 const siteData = {
   "about": {
@@ -358,6 +358,32 @@ const siteData = {
     955
   ],
   "diary": [
+    {
+      "id": 1180,
+      "titleJa": "番号3701",
+      "titleZh": "番號3701",
+      "titleEn": "No. 3701",
+      "excerpt": "🇯🇵| 店長おすすめ 長期割引あり（交通費は含まれません）",
+      "excerptZh": "🇯🇵| 店長推薦 長時間有折扣（不包含交通費） ",
+      "excerptEn": "🇯🇵| Manager's Special: Long-term discounts available (excluding transportation fees)",
+      "contentJa": "気になる女の子は店長までご注文をお願いします\nGleezy：jp5560 | Telegram：tk6659",
+      "contentZh": "在意的女孩請找店長下單\nGleezy：jp5560 | Telegram：tk6659",
+      "contentEn": "For inquiries regarding the girl you are interested in, please place your order with the store manager\nGleezy: jp5560 | Telegram: tk6659",
+      "category": "出勤情報",
+      "date": "2026.12.26",
+      "createdAt": "2026.12.26 16:54:07",
+      "images": [
+        "https://i.ibb.co/F4nVr0Km/photo-2026-10-19-12-42-04.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/F4nVr0Km/photo-2026-10-19-12-42-04.jpg",
+      "stats": {
+        "height": 163,
+        "cup": "E",
+        "age": 24,
+        "weight": 46
+      },
+      "published": true
+    },
     {
       "id": 1179,
       "titleJa": "番号3700",
