@@ -1,5 +1,5 @@
 // ===== 夜桜の夢 — Site Content Database =====
-// Generated: 2026/12/26 下午4:54:44
+// Generated: 2027/1/1 下午2:08:34
 
 const siteData = {
   "about": {
@@ -358,6 +358,29 @@ const siteData = {
     955
   ],
   "diary": [
+    {
+      "id": 1181,
+      "titleJa": "【夜桜の夢】元旦イベント🎉",
+      "titleZh": "【夜桜の夢】元旦活動🎉",
+      "titleEn": "[Cherry Blossoms at Night's Dream] New Year's Day Event 🎉",
+      "excerpt": "",
+      "excerptZh": "",
+      "excerptEn": "",
+      "contentJa": "只要在活動開始前使用即可\n提前預約的話，即使超過時間也能使用\n\n元旦活動截止日期為1月20日",
+      "contentZh": "只要是在活動前使用都可 \n提前預約就算時間超出 也可使用\n\n元旦活動截止時間是 1月20號",
+      "contentEn": "Valid for use anytime before the event.\nEarly reservations can still be used even if the time exceeds the limit.\n\nThe New Year's Day event deadline is January 20th.",
+      "category": "出勤情報",
+      "date": "2027.1.1",
+      "createdAt": "2027.1.1 14:07:15",
+      "images": [
+        "https://i.ibb.co/VWvLFjg5/photo-2027-01-01-13-11-10.jpg",
+        "https://i.ibb.co/C5YMPnZf/photo-2027-01-01-13-44-44.jpg",
+        "https://i.ibb.co/0yKcMtvZ/photo-2027-01-01-13-49-22.jpg"
+      ],
+      "thumbnail": "https://i.ibb.co/VWvLFjg5/photo-2027-01-01-13-11-10.jpg",
+      "stats": null,
+      "published": true
+    },
     {
       "id": 1180,
       "titleJa": "番号3701",
